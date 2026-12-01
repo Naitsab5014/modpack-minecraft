@@ -486,6 +486,11 @@ hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
 
 [[files]]
+file = "mods/studious-keybinds.pw.toml"
+hash = "41ca514f7f497115d122f0a10853e9151e577c06ccf2aae3fcdac7a74e357aa9"
+metafile = true
+
+[[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
 hash = "c29f1e8b9c678db9d42d18e6763bd0f411461a9eeda02a637a7edd80f6dc34e0"
 metafile = true
