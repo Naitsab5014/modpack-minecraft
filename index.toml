@@ -406,6 +406,11 @@ hash = "2c02227ce76ac2dcafc54f840c01caa119e468db3368b6f4625ed22c932915a0"
 metafile = true
 
 [[files]]
+file = "mods/pizza-delight.pw.toml"
+hash = "cf0bf63bfc6bc80ab6d5f910f7a230871d6b5fd4ce5aa3fdd0fc82382564addd"
+metafile = true
+
+[[files]]
 file = "mods/power-grid.pw.toml"
 hash = "6cf3df98e87ac1f05e8b08d6f17041eaa903273aead471959e83b20edb9eeb6d"
 metafile = true
