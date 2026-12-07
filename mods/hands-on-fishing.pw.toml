@@ -1,0 +1,13 @@
+name = "Hands-On Fishing"
+filename = "handson_fishing-neoforge-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bb659cf3d1266db93d434895130d73de9ccbf44e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10068461
+project-id = 1845118
