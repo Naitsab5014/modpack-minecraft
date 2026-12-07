@@ -176,11 +176,6 @@ hash = "8ffed71ee03df2d647703906938ef84b9d82aaf1b0d03bef062abbf372e6c16d"
 metafile = true
 
 [[files]]
-file = "mods/create-biotech.pw.toml"
-hash = "b40a0e4a190cc7be4f577b07e362b88e59650a725a698abf263e6e43979221d8"
-metafile = true
-
-[[files]]
 file = "mods/create-bits-n-bobs.pw.toml"
 hash = "2aa588c0760e81c40fae4df29e14643ddb19d40474bf177206a8f687e70b953e"
 metafile = true
