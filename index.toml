@@ -196,6 +196,11 @@ hash = "d5ec31a858ce86144784a0b35bd6ce390a5066aa8c3dfae986602620df5afbb4"
 metafile = true
 
 [[files]]
+file = "mods/create-contraption-terminals.pw.toml"
+hash = "0eaabd71feeb13bb51455fc6528adf953639fe70b17d9bb90d54bacd8f6377a8"
+metafile = true
+
+[[files]]
 file = "mods/create-deep-dark.pw.toml"
 hash = "59ca697b09cd2339e6bbd524828fed73fa842083846e950a555aa081fedb6c63"
 metafile = true
@@ -721,6 +726,11 @@ hash = "508355257cd7582353500e10c55af32e128a825e11c9503826180cdc5ca79e60"
 metafile = true
 
 [[files]]
+file = "mods/toms-storage.pw.toml"
+hash = "a303683e4c74640f419c31db329e9afc3ee8f388abc5c6a536dc6169c274b5c6"
+metafile = true
+
+[[files]]
 file = "mods/trek.pw.toml"
 hash = "0c3a20a86aef3adac3a3efc0a427322e6cc93eaa73e20c63f31ef3c5f6035053"
 metafile = true
@@ -747,7 +757,7 @@ metafile = true
 
 [[files]]
 file = "mods/weather-glass.pw.toml"
-hash = "9fc678b2c90c509ef5479958b9535df1aa876f919c1c9b56e3ef266c4b6d95be"
+hash = "89c9ce483a5e4b81f1f69f5f5cc40d3189a0461754acfdbf3bb918f8e953cf2d"
 metafile = true
 
 [[files]]
