@@ -436,6 +436,11 @@ hash = "e35dbae7c9bf127df2b5ba33e1fe2f070d16bc3f8de672adb6ee49bc1f09da83"
 metafile = true
 
 [[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
+metafile = true
+
+[[files]]
 file = "mods/hands-on-fishing.pw.toml"
 hash = "b296946811c7886c0938123a8f148875d1cdea07dd197689eb55961b066dc8f9"
 metafile = true
