@@ -631,8 +631,18 @@ hash = "0370c64e808cbc1549b4bc0075f6ab8591d1632e6564baa7626153ab2de24b32"
 metafile = true
 
 [[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
+metafile = true
+
+[[files]]
 file = "mods/recipe-modification.pw.toml"
 hash = "86473f35a06d7af485175734700a3858e7ae138d7bb43ba1d4a8a74320ccfbe1"
+metafile = true
+
+[[files]]
+file = "mods/respawning-animals.pw.toml"
+hash = "3e88d197a1ef48696cee4a7691155b50c27b8dd3bf14a1872780918e2362a4be"
 metafile = true
 
 [[files]]
